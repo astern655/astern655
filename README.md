@@ -1,18 +1,3 @@
-<h2 align="center">안녕하세요, 이찬섭입니다 👋</h2>
-
-<p align="center">
-  <b>AI를 실제로 쓰이는 서비스로 만드는 풀스택 개발자</b><br/>
-  비전 모델, 실시간 음성·번역, 에이전트 도구를 앱과 웹으로 끝까지 구현합니다.
-</p>
-
-<p align="center">
-  <!-- TODO: 본인 이메일 / LinkedIn 주소로 바꾸세요 -->
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/YOUR_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-</p>
-
----
-
 ### 🛠 Tech Stack
 
 **Language**<br/>
